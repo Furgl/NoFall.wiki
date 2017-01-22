@@ -1,17 +1,7 @@
-![](https://i.gyazo.com/cf4b31d7611f45263cd26dea653c480c.png)  
-Improved Hoes makes farming with hoes much quicker and easier. Each type of hoe has a specific range of blocks that it can work with. Within this range, the hoe can till land, harvest crops, or harvest and replant crops. Shifting while using the hoe will operate the hoe normally. Other Vanilla-like hoes from mods can have the same effects when added in the config.
-
-# Actions:
-* Right click crops with hoe = harvest and replant within range
-* Left click crops with hoe = harvest within range
-* Right click ground with hoe = till within range
-* Right click crops without hoe = harvest and replant
-* Left click crops without hoe = harvest
-* Shift = Minecraft default
-
-# Hoe Ranges:
-* Wood - 1x1
-* Stone - 3x3
-* Iron - 5x5
-* Gold - 5x5
-* Diamond - 7x7
+![](https://i.gyazo.com/7036e9f944b771d0d12c06525b4c76cf.png)  
+No Fall prevents you from falling a specified distance. For example if you're about to fall into a deep ravine, No Fall will stop you from moving off the last block and falling down the ravine. It will prevent you from falling even when running, jumping, or being hit off. With this mod, you can run around the top of a mountain, far above ground, or explore the End without worry about falling to your death. No Fall can also be set to prevent you from falling into lava or water. Settings can be changed using commands. 
+# Possible uses
+* playing maps like SkyBlock, SkyGrid, SkySurvival, or other Sky maps
+* safely exploring the End or the Nether
+* avoiding damage in Hardcore mode or Ultra Hardcore (UHC)
+* and many more!
