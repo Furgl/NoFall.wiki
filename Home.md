@@ -1,20 +1,17 @@
-# Commands
-_Note: Tab completion works with all of these commands._
+![](https://i.gyazo.com/cf4b31d7611f45263cd26dea653c480c.png)  
+Improved Hoes makes farming with hoes much quicker and easier. Each type of hoe has a specific range of blocks that it can work with. Within this range, the hoe can till land, harvest crops, or harvest and replant crops. Shifting while using the hoe will operate the hoe normally. Other Vanilla-like hoes from mods can have the same effects when added in the config.
 
-## /nofall
-![](https://sites.google.com/site/furglsmods/_/rsrc/1475340196153/no-fall/commands/nofall.png)  
-This displays all current settings for the mod.
+# Actions:
+* Right click crops with hoe = harvest and replant within range
+* Left click crops with hoe = harvest within range
+* Right click ground with hoe = till within range
+* Right click crops without hoe = harvest and replant
+* Left click crops without hoe = harvest
+* Shift = Minecraft default
 
-## /nofall height [2-255]
-![](https://sites.google.com/site/furglsmods/_/rsrc/1475340196153/no-fall/commands/nofall%20height.png)  
-This sets the height at which No Fall will prevent you from falling. It defaults to 4 (the height at which you first start taking fall damage).
-
-## /nofall avoid [water/lava] [true/false]
-![](https://sites.google.com/site/furglsmods/_/rsrc/1475340196152/no-fall/commands/nofall%20avoid%20lava.png)
-![](https://sites.google.com/site/furglsmods/_/rsrc/1475340196152/no-fall/commands/nofall%20avoid%20water.png)  
-This sets whether or not No Fall will allow you to fall into water or lava (it will not prevent you from walking into water/lava). By default, avoid lava is set to true and avoid water is set to false.
-
-## /nofall [enable/disable]
-![](https://sites.google.com/site/furglsmods/_/rsrc/1475340196152/no-fall/commands/nofall%20disable.png)
-![](https://sites.google.com/site/furglsmods/_/rsrc/1475340196152/no-fall/commands/nofall%20enable.png)  
-This enables or disables the mod.
+# Hoe Ranges:
+* Wood - 1x1
+* Stone - 3x3
+* Iron - 5x5
+* Gold - 5x5
+* Diamond - 7x7
